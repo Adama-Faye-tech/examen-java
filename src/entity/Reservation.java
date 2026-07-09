@@ -17,8 +17,8 @@ public class Reservation {
         this.nombreNuits = nombreNuits;
         this.typeChambre = typeChambre;
         this.statut = StatutReservation.VALIDEE;
-    
-  
+    }
+
     public int getId() { return id; }
     public String getNomClient() { return nomClient; }
     public void setNomClient(String nomClient) { this.nomClient = nomClient; }
